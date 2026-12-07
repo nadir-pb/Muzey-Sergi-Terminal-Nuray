@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260" viewBox="0 0 360 260" role="img" aria-labelledby="title description">
+  <title id="title">Cheerful green frog</title>
+  <desc id="description">A smiling cartoon frog sitting on a lily pad.</desc>
+  <rect width="360" height="260" rx="24" fill="#dff5ff"/>
+  <ellipse cx="180" cy="224" rx="132" ry="24" fill="#77b96a"/>
+  <ellipse cx="180" cy="220" rx="118" ry="20" fill="#96cf78"/>
+  <ellipse cx="180" cy="172" rx="92" ry="52" fill="#59a84d"/>
+  <circle cx="122" cy="110" r="46" fill="#70be5b"/>
+  <circle cx="238" cy="110" r="46" fill="#70be5b"/>
+  <circle cx="122" cy="112" r="25" fill="#f7fff0"/>
+  <circle cx="238" cy="112" r="25" fill="#f7fff0"/>
+  <circle cx="122" cy="116" r="11" fill="#20352a"/>
+  <circle cx="238" cy="116" r="11" fill="#20352a"/>
+  <circle cx="117" cy="111" r="4" fill="#ffffff"/>
+  <circle cx="233" cy="111" r="4" fill="#ffffff"/>
+  <ellipse cx="180" cy="166" rx="83" ry="58" fill="#72bd5d"/>
+  <ellipse cx="180" cy="183" rx="50" ry="28" fill="#e7a5a5"/>
+  <path d="M130 174 Q180 220 230 174" fill="none" stroke="#27402f" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="111" cy="187" rx="34" ry="20" fill="#72bd5d"/>
+  <ellipse cx="249" cy="187" rx="34" ry="20" fill="#72bd5d"/>
+  <ellipse cx="130" cy="214" rx="48" ry="20" fill="#72bd5d"/>
+  <ellipse cx="230" cy="214" rx="48" ry="20" fill="#72bd5d"/>
+  <circle cx="151" cy="154" r="6" fill="#4a963f" opacity=".45"/>
+  <circle cx="209" cy="154" r="6" fill="#4a963f" opacity=".45"/>
+</svg>
